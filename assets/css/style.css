@@ -98,4 +98,8 @@ footer p{margin:0}footer strong{color:var(--ink);font-weight:600}
 @media (max-width:640px){.hero-img{aspect-ratio:4/3}.nav{gap:16px}.btn{padding:13px 22px}.btn-ghost{padding:12px 21px}}
 img,svg,video{max-width:100%}
 h1,h2,h3{overflow-wrap:break-word}
+.to-top{position:fixed;right:clamp(16px,3vw,32px);bottom:clamp(16px,3vw,32px);z-index:40;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;box-shadow:0 6px 20px rgba(18,20,23,.18);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s ease,transform .25s ease,visibility .25s,background-color .15s ease}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover,.to-top:focus-visible{background:var(--blue);color:#fff}
+@media (prefers-reduced-motion:reduce){.to-top{transition:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card,.site-header,.menu-btn span{transition:none}}

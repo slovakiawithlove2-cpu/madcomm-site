@@ -17,7 +17,7 @@ CONFIG = {
 COPY = {
  "en": dict(lang="en", path="/en/", title="Madcomm – Websites & SEO/GEO for small businesses and sole traders in Slovakia",
   meta="Simple, modern websites for small businesses, micro-businesses and sole traders in Slovakia, plus SEO and GEO so customers find you in Google and in AI answers. MADCOM, s. r. o., Veľká Lomnica.",
-  navWeb="Websites &amp; SEO/GEO", navVentures="Ventures", navAbout="About", navContact="Get in touch",
+  navWeb="Websites &amp; SEO/GEO", navVentures="Ventures", navAbout="About", toTop="Back to top", navContact="Get in touch",
   pill="Veľká Lomnica · High Tatras",
   h1a="Websites that get your small business", h1b="found.",
   heroSub="Madcomm sets up simple, modern websites for small businesses, micro-businesses and sole traders in Slovakia, then helps them show up in Google and in AI answers.",
@@ -39,7 +39,7 @@ COPY = {
   other="SK", otherPath="/", otherLabel="Slovenčina"),
  "sk": dict(lang="sk", path="/", title="Madcomm – Weby a SEO/GEO pre malé firmy a živnostníkov na Slovensku",
   meta="Jednoduché, moderné weby pre malé firmy, mikropodniky a živnostníkov na Slovensku a SEO s GEO, aby vás zákazníci našli v Googli aj v odpovediach AI. MADCOM, s. r. o., Veľká Lomnica.",
-  navWeb="Weby &amp; SEO/GEO", navVentures="Projekty", navAbout="O nás", navContact="Kontakt",
+  navWeb="Weby &amp; SEO/GEO", navVentures="Projekty", navAbout="O nás", toTop="Späť nahor", navContact="Kontakt",
   pill="Veľká Lomnica · Vysoké Tatry",
   h1a="Weby, vďaka ktorým vás zákazníci", h1b="nájdu.",
   heroSub="Madcomm pripravuje jednoduché, moderné weby pre malé firmy, mikropodniky a živnostníkov na Slovensku a pomáha im byť viditeľné v Googli aj v odpovediach AI.",
@@ -106,7 +106,7 @@ def page(k):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Manrope:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=10">
+<link rel="stylesheet" href="/assets/css/style.css?v=11">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -175,7 +175,8 @@ def page(k):
 </footer>
 </section>
 </main>
-<script src="/assets/js/main.js?v=10" defer></script>
+<a class="to-top" id="to-top" href="#top" aria-label="{t['toTop']}" title="{t['toTop']}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<script src="/assets/js/main.js?v=11" defer></script>
 </body>
 </html>
 """

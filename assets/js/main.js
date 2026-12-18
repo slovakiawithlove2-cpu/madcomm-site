@@ -39,3 +39,18 @@
     document.getElementById('thanks').style.display = 'block';
   });
 })();
+
+// Back-to-top arrow: appears after scrolling down, scrolls smoothly to the top.
+(function () {
+  var b = document.getElementById('to-top');
+  if (!b) return;
+  function onScroll() { b.classList.toggle('show', window.scrollY > 600); }
+  b.addEventListener('click', function (e) {
+    e.preventDefault();
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    history.replaceState(null, '', location.pathname);
+  });
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
