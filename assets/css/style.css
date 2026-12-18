@@ -32,7 +32,7 @@ section[id]{scroll-margin-top:96px}
 .hero h1{margin:0;font-size:clamp(42px,6vw,86px);line-height:1.04;max-width:1020px}
 .hero p.lead{margin:0;font-size:20px;color:var(--muted);max-width:640px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.hero-img{margin-top:40px;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:50% 58%;border-radius:32px}
+.hero-img{margin-top:40px;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:50% 58%;border-radius:0}
 /* about */
 .about{max-width:1040px;padding:100px 32px;display:flex;flex-direction:column;gap:24px}
 .about h2{margin:0;font-size:clamp(26px,3.2vw,42px);line-height:1.32}
