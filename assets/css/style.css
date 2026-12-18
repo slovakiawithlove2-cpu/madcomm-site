@@ -74,6 +74,7 @@ section[id]{scroll-margin-top:96px}
 .ventures h2{margin:0;font-size:clamp(28px,4.6vw,58px);line-height:1.08}
 .venture{border-radius:clamp(20px,2.4vw,26px);padding:clamp(24px,3.4vw,36px);display:flex;flex-direction:column;gap:14px;text-decoration:none;color:var(--ink);min-height:clamp(210px,22vw,260px)}
 .venture:hover{color:var(--ink)}
+.venture .v-img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 30%;border-radius:14px;box-shadow:0 0 0 1px rgba(18,20,23,.06);margin-bottom:8px}
 .venture .tag{font-size:14px;font-weight:600;color:var(--muted)}
 .venture .name{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);line-height:1.15}
 .venture .desc{color:var(--muted);flex-grow:1}

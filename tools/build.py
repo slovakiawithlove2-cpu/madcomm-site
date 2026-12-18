@@ -61,6 +61,9 @@ COPY = {
   other="EN", otherPath="/en/", otherLabel="English"),
 }
 
+VIMG = ["v-structuredflow.jpg", "v-slovakiawithlove.jpg", "v-sashacreative.jpg"]
+VALT = {"en": ["Structured Flow homepage", "Slovakia with Love website on a laptop and phone", "An editable Canva template from Sasha Creative Design"],
+        "sk": ["Domovská stránka Structured Flow", "Web Slovakia with Love na notebooku a mobile", "Upraviteľná šablóna Canva od Sasha Creative Design"]}
 VENTURES = [("Structured Flow","https://structuredflow.io","structuredflow.io","#F2F3F0"),
             ("Slovakia with Love","https://slovakiawithlove.com","slovakiawithlove.com","#EEF3FF"),
             ("Sasha Creative Design","https://sashacreativedesign.etsy.com","sashacreativedesign.etsy.com","#FBEFE6")]
@@ -78,7 +81,7 @@ def page(k):
         for i, n, d in t["pk"])
     opts = "".join(f'<option value="{i}"{" selected" if i=="seo" else ""}>{n}</option>' for i, n, _ in t["pk"])
     vens = "\n".join(
-        f'<a class="venture card" href="{h}" target="_blank" rel="noopener" style="background:{bg}"><span class="tag">{t["vt"][n]}</span><span class="name">{name}</span><span class="desc">{vd[n]}</span><span class="dom">{dom} ↗</span></a>'
+        f'<a class="venture card" href="{h}" target="_blank" rel="noopener" style="background:{bg}"><img class="v-img" src="/assets/img/{VIMG[n]}" width="800" height="450" loading="lazy" alt="{VALT[k][n]}"><span class="tag">{t["vt"][n]}</span><span class="name">{name}</span><span class="desc">{vd[n]}</span><span class="dom">{dom} ↗</span></a>'
         for n, (name, h, dom, bg) in enumerate(VENTURES))
     en_cur = ' aria-current="true"' if k == "en" else ""
     sk_cur = ' aria-current="true"' if k == "sk" else ""
@@ -103,7 +106,7 @@ def page(k):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Manrope:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=8">
+<link rel="stylesheet" href="/assets/css/style.css?v=9">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -172,7 +175,7 @@ def page(k):
 </footer>
 </section>
 </main>
-<script src="/assets/js/main.js?v=8" defer></script>
+<script src="/assets/js/main.js?v=9" defer></script>
 </body>
 </html>
 """
