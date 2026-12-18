@@ -8,7 +8,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONFIG = {
     "email": "a.hill@madcomm.sk",              # contact address the form sends to
     "service": {"en": "[Service name]", "sk": "[Názov služby]"},
-    "owner": {"en": "[Your name]", "sk": "[Vaše meno]"},
+    "owner": {"en": "Jonathan", "sk": "Jonathan"},
     "price": {"en": {"web": "from €390", "seo": "from €690 + €149/mo", "geo": "from €199"},
               "sk": {"web": "od 390 €", "seo": "od 690 € + 149 €/mes.", "geo": "od 199 €"}},
     "etsy_line": {"en": "[One line on what she makes]", "sk": "[Jedna veta o tom, čo tvorí]"},
@@ -103,11 +103,11 @@ def page(k):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Manrope:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=2">
+<link rel="stylesheet" href="/assets/css/style.css?v=3">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
+<header class="site-header" id="site-header"><div class="wrap">
 <a class="logo" href="{t['path']}">{LOGO_SVG}madcomm</a>
 <nav class="nav" aria-label="Menu">
 <a class="nl" href="#web">{t['navWeb']}</a>
@@ -171,7 +171,7 @@ def page(k):
 </footer>
 </section>
 </main>
-<script src="/assets/js/main.js?v=2" defer></script>
+<script src="/assets/js/main.js?v=3" defer></script>
 </body>
 </html>
 """

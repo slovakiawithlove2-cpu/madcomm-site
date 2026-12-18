@@ -1,3 +1,12 @@
+// Sticky header: show a hairline border once the page is scrolled.
+(function () {
+  var h = document.getElementById('site-header');
+  if (!h) return;
+  function onScroll() { h.classList.toggle('scrolled', window.scrollY > 4); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+
 // Package picker: selecting a card syncs the contact form's package field.
 (function () {
   var cards = document.querySelectorAll('.pkg');
