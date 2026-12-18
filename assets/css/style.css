@@ -16,8 +16,8 @@ a{color:var(--blue)}a:hover{color:var(--blue-dark)}
 .btn-dark{background:var(--ink);color:#fff;padding:11px 20px}.btn-dark:hover{color:#fff}
 .card{transition:transform .2s ease,box-shadow .2s ease}.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(18,20,23,.10)}
 /* header */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);-webkit-backdrop-filter:saturate(180%) blur(12px);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s ease}
-.site-header.scrolled{border-bottom-color:var(--line)}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);-webkit-backdrop-filter:saturate(180%) blur(12px);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s ease,background-color .2s ease}
+.site-header.scrolled{border-bottom-color:var(--line);background:rgba(245,246,243,.92)}
 section[id]{scroll-margin-top:96px}
 .site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:clamp(22px,2.4vw,26px);font-weight:500;color:var(--ink);text-decoration:none}
