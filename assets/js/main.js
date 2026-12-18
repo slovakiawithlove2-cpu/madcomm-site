@@ -3,6 +3,14 @@
   var h = document.getElementById('site-header');
   if (!h) return;
   function onScroll() { h.classList.toggle('scrolled', window.scrollY > 4); }
+  // Mobile menu (hamburger)
+  var btn = h.querySelector('.menu-btn');
+  function setOpen(open) { h.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); }
+  if (btn) {
+    btn.addEventListener('click', function () { setOpen(btn.getAttribute('aria-expanded') !== 'true'); });
+    h.querySelectorAll('.nav a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 })();

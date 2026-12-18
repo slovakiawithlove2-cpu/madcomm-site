@@ -26,6 +26,20 @@ section[id]{scroll-margin-top:96px}
 .lang{display:flex;background:#F2F3F0;border-radius:999px;padding:4px}
 .lang a{padding:6px 12px;border-radius:999px;color:var(--soft);text-decoration:none;font-size:13px;font-weight:700}
 .lang a[aria-current]{background:#fff;color:var(--ink)}
+.menu-btn{display:none}
+@media (max-width:860px){
+.menu-btn{display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:7px;width:44px;height:44px;padding:0 9px;margin-right:-9px;background:none;border:0;cursor:pointer}
+.menu-btn span{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .2s ease,width .2s ease}
+.menu-btn span:first-child{width:26px}
+.menu-btn span:last-child{width:15px}
+.menu-btn[aria-expanded="true"] span:first-child{width:24px;transform:translateY(4.5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:last-child{width:24px;transform:translateY(-4.5px) rotate(-45deg)}
+.site-header .nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:6px;padding:4px 0 20px}
+.site-header.open{border-bottom-color:var(--line)}
+.site-header.open .nav{display:flex}
+.site-header .nav .nl{font-size:20px;padding:8px 0;border-bottom:0}
+.site-header .nav .btn-dark{margin-top:8px}
+}
 /* hero */
 .hero{padding:72px 0 40px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:26px}
 .pill{margin:0;font-size:14px;font-weight:600;color:var(--blue);background:var(--blue-tint);padding:8px 14px;border-radius:999px}
@@ -79,4 +93,4 @@ textarea.fi{resize:none;height:120px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding:32px 8px 0;font-size:14px;color:var(--soft)}
 footer p{margin:0}footer strong{color:var(--ink);font-weight:600}
 @media (max-width:640px){.wrap{padding:0 20px}.contact,.ventures,.about{padding-left:20px;padding-right:20px}.contact-box{padding:40px 24px}.hero-img{aspect-ratio:4/3}.nav{gap:16px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card,.site-header{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card,.site-header,.menu-btn span{transition:none}}

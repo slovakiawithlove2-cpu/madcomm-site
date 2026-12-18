@@ -103,13 +103,14 @@ def page(k):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Manrope:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=5">
+<link rel="stylesheet" href="/assets/css/style.css?v=6">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
 <header class="site-header" id="site-header"><div class="wrap">
 <a class="logo" href="{t['path']}">{LOGO_SVG}madcomm</a>
-<nav class="nav" aria-label="Menu">
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
+<nav class="nav" id="site-nav" aria-label="Menu">
 <a class="nl" href="#web">{t['navWeb']}</a>
 <a class="nl" href="#ventures">{t['navVentures']}</a>
 <a class="nl" href="#about">{t['navAbout']}</a>
@@ -171,7 +172,7 @@ def page(k):
 </footer>
 </section>
 </main>
-<script src="/assets/js/main.js?v=5" defer></script>
+<script src="/assets/js/main.js?v=6" defer></script>
 </body>
 </html>
 """
