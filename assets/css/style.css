@@ -72,6 +72,7 @@ section[id]{scroll-margin-top:96px}
 form{display:flex;flex-direction:column;gap:14px}
 label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:500}
 .fi{width:100%;background:#fff;border:1px solid #D5D8DD;color:var(--ink);border-radius:12px;padding:13px 14px;font:inherit;font-size:16px}
+textarea.fi{resize:none;height:120px}
 .fi:focus{outline:2px solid var(--blue);outline-offset:1px}
 .thanks{display:none;background:#fff;border-radius:22px;padding:36px}
 .thanks p{margin:0 0 8px}

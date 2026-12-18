@@ -23,13 +23,13 @@ COPY = {
   heroSub="Madcomm sets up simple, modern websites for small businesses, micro-businesses and sole traders in Slovakia, then helps them show up in Google and in AI answers.",
   ctaFree="Free consultation", ctaVentures="Our ventures", heroAlt="A turquoise mountain lake below rocky peaks in the High Tatras",
   aboutEyebrow="About Madcomm",
-  aboutA="Madcomm is a small family company from Veľká Lomnica, under the High Tatras. It’s where Saša and {owner} run", aboutB="everything we do", aboutC=": websites for small businesses and sole traders, product leadership, Tatra travel films and a creative shop.",
+  aboutA="Madcomm is a small family company from Veľká Lomnica, under the High Tatras. It’s where Saša and {owner} run", aboutB="everything we do", aboutC=": Websites for small businesses and sole traders, product leadership, Tatra travel films and a creative shop.",
   webEyebrow="Websites &amp; SEO/GEO · {service}", webH2="What working with Saša looks like.", workAlt="Working on a website at a laptop",
-  f1h="A website set up for you, start to finish.", f1p="Domain, design, text and Google Business profile. You tell us about your business; we handle the rest and keep it simple to update.",
+  f1h="A website set up for you, start to finish.", f1p="Domain, design, text and Google Business profile. You tell us about your business; We handle the rest and keep it simple to update.",
   f2h="Found on Google, and in AI answers.", f2p="SEO gets you into search results. GEO makes sure tools like ChatGPT and Google’s AI can understand and recommend you too.",
   pkgH="Simple packages, no long contracts.", pkgHint="Prices exclude VAT. Pick one and it’s carried into the contact form.", choose="Choose →", chosen="Selected ✓",
   pk=[("web","Website","A clean one-to-five page site, mobile-ready, with your contact details and Google profile."),
-      ("seo","Website + SEO","Everything in Website, plus local SEO: keywords, reviews and listings, checked monthly."),
+      ("seo","Website + SEO","Everything in Website, plus local SEO: Keywords, reviews and listings, checked monthly."),
       ("geo","GEO add-on","Structured content and FAQs so AI assistants can find, trust and recommend you.")],
   venH2="Everything else we’re building.", vt=["Fractional product lead","Travel · YouTube","Etsy shop"],
   vd=["Senior product leadership for teams, without a full-time hire.","Films and guides that bring visitors to the High Tatras.","Saša’s own designs, available on Etsy."],
@@ -45,13 +45,13 @@ COPY = {
   heroSub="Madcomm pripravuje jednoduché, moderné weby pre malé firmy, mikropodniky a živnostníkov na Slovensku a pomáha im byť viditeľné v Googli aj v odpovediach AI.",
   ctaFree="Konzultácia zdarma", ctaVentures="Naše projekty", heroAlt="Tyrkysové horské pleso pod skalnatými štítmi Vysokých Tatier",
   aboutEyebrow="O Madcomm",
-  aboutA="Sme malá rodinná firma z Veľkej Lomnice pod Vysokými Tatrami. Saša a {owner} tu spájajú", aboutB="všetko, čo robíme", aboutC=": weby pre malé firmy a živnostníkov, produktové vedenie, filmy o Tatrách a kreatívny obchod.",
+  aboutA="Sme malá rodinná firma z Veľkej Lomnice pod Vysokými Tatrami. Saša a {owner} tu spájajú", aboutB="všetko, čo robíme", aboutC=": Weby pre malé firmy a živnostníkov, produktové vedenie, filmy o Tatrách a kreatívny obchod.",
   webEyebrow="Weby &amp; SEO/GEO · {service}", webH2="Ako to funguje so Sašou.", workAlt="Práca na webe pri notebooku",
   f1h="Web pripravený od začiatku do konca.", f1p="Doména, dizajn, texty aj profil na Googli. Vy nám poviete o svojej firme, my sa postaráme o zvyšok a web bude jednoduchý na úpravy.",
   f2h="Nájdu vás v Googli aj v odpovediach AI.", f2p="SEO vás dostane do výsledkov vyhľadávania. GEO zabezpečí, že vás pochopia a odporučia aj nástroje ako ChatGPT či AI od Googlu.",
   pkgH="Jednoduché balíky, bez dlhých zmlúv.", pkgHint="Ceny sú uvedené bez DPH. Vyberte si balík a prenesie sa do kontaktného formulára.", choose="Vybrať →", chosen="Vybrané ✓",
   pk=[("web","Web","Čistý web s 1 až 5 stránkami, pripravený pre mobil, s kontaktmi a profilom na Googli."),
-      ("seo","Web + SEO","Všetko z balíka Web a k tomu lokálne SEO: kľúčové slová, recenzie a katalógy, s mesačnou kontrolou."),
+      ("seo","Web + SEO","Všetko z balíka Web a k tomu lokálne SEO: Kľúčové slová, recenzie a katalógy, s mesačnou kontrolou."),
       ("geo","GEO doplnok","Štruktúrovaný obsah a časté otázky, aby vás AI asistenti vedeli nájsť a odporučiť.")],
   venH2="Čo ešte budujeme.", vt=["Frakčný produktový líder","Cestovanie · YouTube","Obchod na Etsy"],
   vd=["Skúsené produktové vedenie pre tímy, bez prijatia na plný úväzok.","Filmy a tipy, ktoré privádzajú návštevníkov do Vysokých Tatier.","Sašine vlastné návrhy, dostupné na Etsy."],
@@ -103,7 +103,7 @@ def page(k):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Manrope:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=4">
+<link rel="stylesheet" href="/assets/css/style.css?v=5">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -171,7 +171,7 @@ def page(k):
 </footer>
 </section>
 </main>
-<script src="/assets/js/main.js?v=4" defer></script>
+<script src="/assets/js/main.js?v=5" defer></script>
 </body>
 </html>
 """
