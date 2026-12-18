@@ -6,10 +6,11 @@ import html, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 CONFIG = {
-    "email": "[EMAIL]",              # contact address the form sends to
+    "email": "a.hill@madcomm.sk",              # contact address the form sends to
     "service": {"en": "[Service name]", "sk": "[Názov služby]"},
     "owner": {"en": "[Your name]", "sk": "[Vaše meno]"},
-    "price": {"en": "[YOUR PRICE]", "sk": "[VAŠA CENA]"},
+    "price": {"en": {"web": "from €390", "seo": "from €690 + €149/mo", "geo": "from €199"},
+              "sk": {"web": "od 390 €", "seo": "od 690 € + 149 €/mes.", "geo": "od 199 €"}},
     "etsy_line": {"en": "[One line on what she makes]", "sk": "[Jedna veta o tom, čo tvorí]"},
 }
 
@@ -73,7 +74,7 @@ def page(k):
     vd = [d.format(**fill) for d in t["vd"]]
     price = CONFIG["price"][k]
     pkgs = "\n".join(
-        f'<button type="button" class="pkg card" data-id="{i}" aria-pressed="{str(i=="seo").lower()}"><span class="name">{n}</span><span class="desc">{d}</span><span class="meta">{price} · <span class="off">{t["choose"]}</span><span class="on">{t["chosen"]}</span></span></button>'
+        f'<button type="button" class="pkg card" data-id="{i}" aria-pressed="{str(i=="seo").lower()}"><span class="name">{n}</span><span class="desc">{d}</span><span class="meta">{price[i]} · <span class="off">{t["choose"]}</span><span class="on">{t["chosen"]}</span></span></button>'
         for i, n, d in t["pk"])
     opts = "".join(f'<option value="{i}"{" selected" if i=="seo" else ""}>{n}</option>' for i, n, _ in t["pk"])
     vens = "\n".join(
