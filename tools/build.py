@@ -32,7 +32,7 @@ COPY = {
       ("seo","Website + SEO","Everything in Website, plus local SEO: keywords, reviews and listings, checked monthly."),
       ("geo","GEO add-on","Structured content and FAQs so AI assistants can find, trust and recommend you.")],
   venH2="Everything else we’re building.", vt=["Fractional product lead","Travel · YouTube","Etsy shop"],
-  vd=["Senior product leadership for teams, without a full-time hire.","Films and guides that bring visitors to the High Tatras.","Saša’s handmade designs. {etsy}"],
+  vd=["Senior product leadership for teams, without a full-time hire.","Films and guides that bring visitors to the High Tatras.","Saša’s own designs, available on Etsy."],
   ctaA="Let’s get your business", ctaSub="Book a free 20-minute call, in Slovak or English. Tell us a little about your business and pick a package if you already know.",
   fName="Your name", fEmail="Email", fPkg="Package", fMsg="About your business", fSend="Send",
   subject="Website enquiry", thanksH="Thank you!", thanksP="Your email app should have opened with your message. Just press send, and Saša will reply within a day.",
@@ -54,7 +54,7 @@ COPY = {
       ("seo","Web + SEO","Všetko z balíka Web a k tomu lokálne SEO: kľúčové slová, recenzie a katalógy, s mesačnou kontrolou."),
       ("geo","GEO doplnok","Štruktúrovaný obsah a časté otázky, aby vás AI asistenti vedeli nájsť a odporučiť.")],
   venH2="Čo ešte budujeme.", vt=["Frakčný produktový líder","Cestovanie · YouTube","Obchod na Etsy"],
-  vd=["Skúsené produktové vedenie pre tímy, bez prijatia na plný úväzok.","Filmy a tipy, ktoré privádzajú návštevníkov do Vysokých Tatier.","Sašine ručne robené návrhy. {etsy}"],
+  vd=["Skúsené produktové vedenie pre tímy, bez prijatia na plný úväzok.","Filmy a tipy, ktoré privádzajú návštevníkov do Vysokých Tatier.","Sašine vlastné návrhy, dostupné na Etsy."],
   ctaA="Nech vás zákazníci", ctaSub="Bezplatný 20-minútový hovor, po slovensky alebo anglicky. Napíšte nám pár slov o firme a ak už viete, vyberte balík.",
   fName="Vaše meno", fEmail="E-mail", fPkg="Balík", fMsg="O vašej firme", fSend="Odoslať",
   subject="Dopyt na web", thanksH="Ďakujeme!", thanksP="Otvorila sa vám e-mailová aplikácia so správou. Stačí ju odoslať a Saša odpovie do jedného dňa.",
@@ -63,7 +63,7 @@ COPY = {
 
 VENTURES = [("Structured Flow","https://structuredflow.io","structuredflow.io","#F2F3F0"),
             ("Slovakia with Love","https://slovakiawithlove.com","slovakiawithlove.com","#EEF3FF"),
-            ("Saša Creative","https://sasacreative.etsy.com","sasacreative.etsy.com","#FBEFE6")]
+            ("Sasha Creative Design","https://sashacreativedesign.etsy.com","sashacreativedesign.etsy.com","#FBEFE6")]
 
 LOGO_SVG = '<svg aria-hidden="true" width="30" height="20" viewBox="0 0 30 20" fill="none" stroke="#2B59C3" stroke-width="2.4" stroke-linejoin="round"><path d="M1 19 L10 5 L15 12 L20 2 L29 19 Z"/></svg>'
 
